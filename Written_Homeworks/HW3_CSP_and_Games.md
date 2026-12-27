@@ -1,6 +1,6 @@
 # Written Homework 3 — CSPs and Adversarial Search (HW3)
 
-Artificial Intelligence — Iran University of Science and Technology (Fall 2020)
+Artificial Intelligence — Iran University of Science and Technology
 
 ---
 

@@ -1,6 +1,6 @@
 # Written Homework 7 — Particle Filtering and Naive Bayes (HW7)
 
-Artificial Intelligence — Iran University of Science and Technology (Fall 2020)
+Artificial Intelligence — Iran University of Science and Technology
 
 ---
 

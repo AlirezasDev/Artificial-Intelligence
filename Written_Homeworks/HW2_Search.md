@@ -1,6 +1,6 @@
 # Written Homework 2 — Search & Heuristics (HW2)
 
-Artificial Intelligence — Iran University of Science and Technology (Fall 2020)
+Artificial Intelligence — Iran University of Science and Technology
 
 ---
 

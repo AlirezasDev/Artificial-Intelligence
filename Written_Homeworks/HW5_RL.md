@@ -1,6 +1,6 @@
 # Written Homework 5 — Reinforcement Learning (HW5)
 
-Artificial Intelligence — Iran University of Science and Technology (Fall 2020)
+Artificial Intelligence — Iran University of Science and Technology
 
 ---
 

@@ -1,6 +1,6 @@
 # Written Homework 6 — Bayes' Nets, Decision Networks, and HMMs (HW6)
 
-Artificial Intelligence — Iran University of Science and Technology (Fall 2020)
+Artificial Intelligence — Iran University of Science and Technology
 
 ---
 

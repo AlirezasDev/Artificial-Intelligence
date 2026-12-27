@@ -1,6 +1,6 @@
 # Electronic Homework 1 (Gradescope) — Summary & Conceptual Review
 
-Electronic Homework 1 was an online auto-graded Gradescope quiz covering the introductory lectures of Artificial Intelligence (IUST Fall 2020, adapted from UC Berkeley CS188). Below is a structured summary of the core concepts and derivations tested in this quiz.
+Electronic Homework 1 was an online auto-graded Gradescope quiz covering the introductory lectures of Artificial Intelligence (IUST, adapted from UC Berkeley CS188). Below is a structured summary of the core concepts and derivations tested in this quiz.
 
 ## 1. Search Problem Formulation
 
