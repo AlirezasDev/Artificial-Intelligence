@@ -2,7 +2,7 @@
 
 [![Python 3](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/) [![.NET 8](https://img.shields.io/badge/C%23-.NET%208-purple.svg)]() [![Coursework](https://img.shields.io/badge/Coursework-IUST%20%2F%20CS188-informational.svg)]()
 
-Coursework, programming projects, and written homework solutions for **Artificial Intelligence** (Fall 2020, Iran University of Science and Technology — Dr. Sauleh Eetemadi & Dr. Mohammad Taher Pilehvar, adapted from UC Berkeley CS188).
+Coursework, programming projects, and written homework solutions for **Artificial Intelligence** (Iran University of Science and Technology — Dr. Sauleh Eetemadi & Dr. Mohammad Taher Pilehvar, adapted from UC Berkeley CS188).
 
 ## Repository Structure
 
